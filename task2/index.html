@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phishing Awareness Training</title>
+  <style>
+    :root { --ink:#172033; --accent:#2563eb; --good:#15803d; --bad:#b91c1c; --soft:#eef4ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; color:var(--ink); background:#dbe7fa; }
+    main { max-width:980px; margin:auto; min-height:100vh; display:grid; grid-template-rows:auto 1fr auto; }
+    header { background:var(--ink); color:white; padding:18px 28px; display:flex; justify-content:space-between; }
+    section { display:none; background:white; padding:36px 48px; overflow:auto; }
+    section.active { display:block; }
+    h1 { margin-top:0; font-size:36px; } h2 { font-size:29px; } h3 { margin-bottom:8px; }
+    .kicker { color:#93c5fd; text-transform:uppercase; letter-spacing:.12em; font-weight:700; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { border:1px solid #dbe3ef; border-radius:12px; padding:18px; background:white; }
+    .danger { background:#fff1f2; border-left:5px solid var(--bad); }
+    .safe { background:#f0fdf4; border-left:5px solid var(--good); }
+    .email { border:1px solid #ccd6e5; border-radius:10px; padding:20px; background:#fafafa; }
+    .email div { margin:7px 0; } .fake { color:#dc2626; font-weight:bold; }
+    ul.checks { line-height:1.8; } .quiz label { display:block; margin:12px 0; padding:12px; border-radius:8px; background:var(--soft); cursor:pointer; }
+    button { border:0; border-radius:8px; padding:11px 18px; font-weight:700; cursor:pointer; }
+    .nav { background:white; padding:16px 28px; display:flex; justify-content:space-between; border-top:1px solid #dde5ef; }
+    .next { background:var(--accent); color:white; } .prev { background:#e2e8f0; }
+    #feedback { min-height:24px; margin-top:12px; font-weight:bold; }
+  </style>
+</head>
+<body>
+<main>
+  <header><strong>Phishing Awareness</strong><span id="progress">1 / 7</span></header>
+  <section class="active">
+    <p class="kicker">Cyber security module</p>
+    <h1>Stop the Phish</h1>
+    <p>Learn to recognize deceptive messages, fake websites, and social engineering before attackers gain access to your accounts or data.</p>
+    <div class="grid">
+      <div class="card"><h3>Recognize</h3><p>Spot suspicious senders, links, and urgency.</p></div>
+      <div class="card"><h3>Verify</h3><p>Confirm requests using a trusted, separate channel.</p></div>
+      <div class="card"><h3>Report</h3><p>Forward suspicious messages to your security team.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>What is phishing?</h2>
+    <p>Phishing is a social engineering attack that impersonates a trusted person or organization to steal credentials, money, or sensitive data.</p>
+    <div class="grid">
+      <div class="card"><h3>Email</h3><p>Deceptive links or attachments</p></div>
+      <div class="card"><h3>SMS / Voice</h3><p>Smishing or vishing requests</p></div>
+      <div class="card"><h3>Fake sites</h3><p>Look-alike login pages</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Red flags in an email</h2>
+    <div class="email">
+      <div><strong>From:</strong> <span class="fake">PayPaI Support &lt;security@paypa1-alert.com&gt;</span></div>
+      <div><strong>Subject:</strong> URGENT: Account suspended — verify now</div>
+      <div>The link <span class="fake">https://paypa1-alert.com/login</span> asks you to enter a password.</div>
+    </div>
+    <ul class="checks">
+      <li>Misspelled domain or suspicious look-alike characters</li>
+      <li>Unexpected urgency or threat</li>
+      <li>Generic greeting</li>
+      <li>Link destination differs from displayed text</li>
+      <li>Grammar and design errors</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Social engineering tactics</h2>
+    <div class="grid">
+      <div class="card danger"><h3>Authority</h3><p>"This is the CEO; act immediately."</p></div>
+      <div class="card danger"><h3>Fear</h3><p>"Your account will be deleted in 30 minutes."</p></div>
+      <div class="card danger"><h3>Scarcity</h3><p>"Only five vouchers remain."</p></div>
+      <div class="card danger"><h3>Curiosity</h3><p>"View the confidential salary list."</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Verify before you trust</h2>
+    <div class="grid">
+      <div class="card safe"><h3>Type it yourself</h3><p>Enter the organization's known address in a browser. Do not follow the email link.</p></div>
+      <div class="card safe"><h3>Use MFA</h3><p>Prefer app or hardware-key MFA over SMS when possible.</p></div>
+      <div class="card safe"><h3>Call back</h3><p>Use a number from the official website or a known contact.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Real-world scenario</h2>
+    <p>An employee receives a "password expiry" message requesting immediate login. The page copies the company portal but uses a newly registered domain.</p>
+    <div class="grid">
+      <div class="card"><h3>Wrong response</h3><p>Enter credentials and then continue working.</p></div>
+      <div class="card safe"><h3>Best response</h3><p>Do not enter anything, inspect the URL, report the message, and request verification.</p></div>
+    </div>
+  </section>
+  <section class="quiz">
+    <h2>Knowledge check</h2>
+    <p><strong>1.</strong> Which action is safest after a suspicious "password reset" email?</p>
+    <label><input type="radio" name="q1" value="a"> Open the link to verify quickly</label>
+    <label><input type="radio" name="q1" value="b"> Navigate to the site yourself using a saved bookmark or known address</label>
+    <p><strong>2.</strong> A colleague asks for gift cards and says the request is urgent. What should you do?</p>
+    <label><input type="radio" name="q2" value="a"> Verify through a phone call or another trusted channel</label>
+    <label><input type="radio" name="q2" value="b"> Buy cards because the request appears important</label>
+    <p><strong>3.</strong> After entering credentials on a suspected fake site, what comes first?</p>
+    <label><input type="radio" name="q3" value="a"> Change the password, revoke sessions, and report it</label>
+    <label><input type="radio" name="q3" value="b"> Wait several days to see if anything happens</label>
+    <button onclick="checkQuiz()">Check answers</button>
+    <p id="feedback"></p>
+  </section>
+  <nav class="nav">
+    <button class="prev" onclick="move(-1)">Previous</button>
+    <button class="next" onclick="move(1)">Next</button>
+  </nav>
+</main>
+<script>
+  let index = 0;
+  const slides = [...document.querySelectorAll("section")];
+  function move(delta) {
+    index = Math.max(0, Math.min(slides.length - 1, index + delta));
+    slides.forEach((slide, i) => slide.classList.toggle("active", i === index));
+    document.getElementById("progress").textContent = `${index + 1} / ${slides.length}`;
+  }
+  function checkQuiz() {
+    const answers = { q1:"b", q2:"a", q3:"a" };
+    let score = 0;
+    for (const [name, answer] of Object.entries(answers)) {
+      if (document.querySelector(`input[name="${name}"]:checked`)?.value === answer) score++;
+    }
+    const feedback = document.getElementById("feedback");
+    feedback.textContent = `Score: ${score}/3 — ${score === 3 ? "Excellent! You are ready to spot phishing." : "Review the red flags and try again."}`;
+  }
+</script>
+</body>
+</html>
